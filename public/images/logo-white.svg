@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" fill="none">
+    <g transform="translate(10, 8)">
+        <path d="M 6 44 L 6 22 A 16 16 0 0 1 38 22 L 38 44" stroke="#FAF8F5" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        <line x1="12" y1="36" x2="32" y2="36" stroke="#D68C72" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M 16 41 Q 22 39 28 41" stroke="#9BB090" stroke-width="1" fill="none" stroke-linecap="round"/>
+        <path d="M 22 14 C 20 18 20 25 22 28 C 24 25 24 18 22 14 Z" fill="#FAF8F5"/>
+    </g>
+
+    <text x="64" y="28" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" font-weight="600" fill="#FAF8F5" letter-spacing="7">AURELIA</text>
+    <text x="66" y="43" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="7.5" font-weight="500" fill="#A8A29E" letter-spacing="3.2">THERMAL BATHS &amp; BOTANICAL SANCTUARY</text>
+</svg>
